@@ -37,9 +37,10 @@ forecast (about 1 MB per hour) and keeps the weather of the theater's missions c
 
 **Offline:** download the files from the release pages with any download manager, put them all into one folder, then click
 **Local files...** and choose that folder (or `/data="X:\that folder"`). Everything found there is read from there; only what is
-missing is downloaded. For 1.0.4: `latest.json`, `USSouthwest-1.0.1.idx.gz`, `update-1.0.4.idx` and all `update-1.0.4-NNN.pak`
-(release `updates-1.0.4`), `update-1.0.3-001.pak` (release `updates-1.0.3`) and, for a fresh install or a repair, the
-`USSouthwest-NNN.pak` files of release `base-1.0.1` (the 1.0.1 torrent download holds the same files).
+missing is downloaded. For 1.0.6: `latest.json`, `USSouthwest-1.0.1.idx.gz`, `update-1.0.6.idx` and `update-1.0.6-001.pak`
+(release `updates-1.0.6`), `update-1.0.5-001.pak` to `update-1.0.5-004.pak` (release `updates-1.0.5`), `update-1.0.4-001.pak` to
+`update-1.0.4-047.pak` (release `updates-1.0.4`), `update-1.0.3-001.pak` (release `updates-1.0.3`) and, for a fresh install or a
+repair, the `USSouthwest-NNN.pak` files of release `base-1.0.1` (the 1.0.1 torrent download holds the same files).
 
 After installing: start Falcon BMS, choose **US Southwest** in the Theater menu, then restart BMS.
 
