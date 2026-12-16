@@ -3,7 +3,9 @@
 The US Southwest add-on theater: the western United States and northern Mexico on a 2,048 km square, with 783 airfields,
 generated buildings, real aerial imagery, night lighting, an objective network and five campaigns.
 
-Free add-on, not for sale. Not affiliated with or endorsed by Benchmark Sims.
+Free to download and use, not for sale. **Free access does not make it open source:** the theater's files, methods and tools
+are not open source and may not be reused without permission (see [License](#license)). Not affiliated with or endorsed by
+Benchmark Sims.
 
 ## Install, update, repair: one program
 
@@ -69,3 +71,27 @@ Exit code 0 = nothing to do or done, 1 = stopped with a reason in the log, 2 = e
 | `update-<version>-NNN.pak` | the files that changed in that version (files that did not change stay in the release that brought them) |
 
 The data of version 1.0.1 is in the release `base-1.0.1`. The program reads only the parts of each data file it needs.
+
+## License
+
+Copyright © 2026 US Southwest Theater. All rights reserved.
+
+**Free access.** You may download, install and use the theater free of charge for your own personal, non-commercial use with
+Falcon BMS, and you may share links to this page.
+
+**Not open source.** Free access is not an open-source licence. No source code, tools or methods are published, and no part of
+the theater is released under an open-source or Creative Commons licence. Downloading the theater gives you no right to reuse
+any of its contents.
+
+Without written permission you may not:
+
+- redistribute, re-upload, mirror or sell the theater or any of its files (links to this page are welcome);
+- copy, extract, modify or reuse any part of it in another theater, mod, add-on or product. This includes the shaders and
+  materials, the coastline and water data, terrain, imagery tiles, airfield and building models, textures, lighting and
+  campaign data;
+- decompile, disassemble or reverse-engineer the shaders, the installer or any other file to reproduce how they work.
+
+Files that are changed versions of Falcon BMS files remain subject to Benchmark Sims' own terms; this notice covers the changes
+made to them. Public source data keeps its own terms: map and building data © OpenStreetMap contributors, available under the
+Open Database License (openstreetmap.org/copyright); further sources include USGS (Landsat, 3DEP, NAIP), Copernicus Sentinel-2,
+ESA WorldCover, Microsoft building footprints, the FAA and NOAA.
